@@ -1,6 +1,6 @@
 # StudyFlow
 
-<<<<<<< HEAD
+Assignment & Lab Tracker
 Assignment & Lab
 =======
 Assignment & Lab Tracker with Dashboard !!
