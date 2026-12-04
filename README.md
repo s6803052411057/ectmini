@@ -1,6 +1,6 @@
 # StudyFlow
 
-Assignment and Lab 
+Assignment & Lab
 
 ## Description
 
